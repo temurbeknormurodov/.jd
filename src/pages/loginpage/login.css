@@ -1,0 +1,27 @@
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+input {
+  border: 2px solid blue;
+  border-radius: 4px;
+  padding: 0.5em;
+  font-size: 1em;
+  width: 400px;
+  box-sizing: border-box;
+
+}
+.login-button{
+    background-color: blue;
+    height: 50px;
+    width: 170px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5em 1em;
+    font-size: 1em;
+    cursor: pointer;
+}
